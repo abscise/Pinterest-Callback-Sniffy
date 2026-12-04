@@ -1,1 +1,0 @@
-# Pinterest-Callback-Sniffy
